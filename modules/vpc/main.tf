@@ -17,7 +17,7 @@ resource "aws_subnet" "my-vpc-subnet" {
   }
 }
 
-output "subnet-id"{
+output "subnet_id" {
   value = aws_subnet.my-vpc-subnet.id
   description = " subnet where my ec2 launch"
 }
