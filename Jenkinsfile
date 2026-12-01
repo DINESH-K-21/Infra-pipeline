@@ -50,4 +50,15 @@ pipeline{
             }
         }
     }
+
+    post {
+        success {
+            echo 'Terraform pipeline completed successfully!'
+        }
+
+        failure {
+            echo 'Terraform pipeline failed!'
+        }
+
+    }
 }

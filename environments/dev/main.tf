@@ -7,7 +7,7 @@ module "vpc" {
     
 }
 
-module "vpc" {
+module "ec2" {
     source = "../../modules/vpc"
     ami_id = "ami-0fc046003f946a104"
     instance_type = "t3.micro"
