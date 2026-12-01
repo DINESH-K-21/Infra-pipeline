@@ -11,6 +11,6 @@ module "ec2" {
   ami_id        = "ami-0fc046003f946a104"
   instance_type = "t3.micro"
   subnet_id_ec2 = module.vpc.subnet_id
-  ec2_count     = 2
+  ec2_count     = 1
   env           = "dev"
 }
