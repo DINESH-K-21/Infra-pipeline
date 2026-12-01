@@ -13,7 +13,7 @@ variable "subnet_id_ec2" {
     description = "Subnet id of my ec2"
 }
 variable "ec2_count" {
-    type = string
+    type = number
     description = "Count of my ec2"
 }
 
