@@ -1,3 +1,4 @@
+/*
 module "vpc" {
   source            = "../../modules/vpc"
   vpc_cidr          = "10.0.0.0/16"
@@ -13,4 +14,4 @@ module "ec2" {
   subnet_id_ec2 = module.vpc.subnet_id
   ec2_count     = 1
   env           = "dev"
-}
+}*/
